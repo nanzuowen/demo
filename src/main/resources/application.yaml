@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: demo
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/user_demo?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=utf-8
+    username: root
+    password: 123456
+  # MyBatis 专属配置（让你的开发体验起飞）
+  mybatis:
+    configuration:
+      # 控制台打印 SQL 语句（调试神器，一定要开）
+      log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+      # 自动驼峰映射：数据库的 user_name 自动映射成 Java 的 userName（省去写 ResultMap）
+      map-underscore-to-camel-case: true
