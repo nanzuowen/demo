@@ -13,3 +13,13 @@ spring:
       log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
       # 自动驼峰映射：数据库的 user_name 自动映射成 Java 的 userName（省去写 ResultMap）
       map-underscore-to-camel-case: true
+  redis:
+    host: localhost
+    port: 6379
+    database: 0
+    timeout: 3000ms
+    lettuce:
+      pool:
+        max-active: 8
+        max-idle: 8
+        min-idle: 0

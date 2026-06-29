@@ -4,7 +4,6 @@ import com.example.demo.entity.UserAccount;
 import org.apache.ibatis.annotations.Insert;
 import org.apache.ibatis.annotations.Mapper;
 import org.apache.ibatis.annotations.Options;
-import org.apache.ibatis.annotations.Param;
 
 @Mapper
 public interface UserAccountMapper {
